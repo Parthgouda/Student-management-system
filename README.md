@@ -1,2 +1,11 @@
-# Student-management-system
-Console-based Student Management System in C with CRUD operations and input validation.
+# Student Management System (C)
+
+## Features
+- Add Student
+- View Students
+- Search Student
+- Delete Student
+- Input Validation
+
+## Output
+![Output](output.png)
